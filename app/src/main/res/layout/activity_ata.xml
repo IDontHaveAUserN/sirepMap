@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activities.AtaActivity">
+
+    <androidx.cardview.widget.CardView
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="6dp"
+        android:id="@+id/cardInfoEleicao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="15dp">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:background="@color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Primeira linha -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.8"
+                android:gravity="start"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:id="@+id/textTipoEleicao"
+                    android:fontFamily="@font/inter_bold"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Eleição "
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/textCirculo"
+                    android:fontFamily="@font/inter_medium"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Círculo"
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:layout_marginBottom="6dp"
+                    android:id="@+id/textSetor"
+                    android:fontFamily="@font/inter_medium"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Setor" />
+
+                <TextView
+                    android:id="@+id/textDistrito"
+                    android:fontFamily="@font/inter_medium"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Distrito"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="match_parent"
+                android:layout_marginHorizontal="8dp"
+                android:background="@color/light_sand"/>
+
+            <!-- Segunda linha -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:id="@+id/textTabanca"
+                    android:fontFamily="@font/inter_bold"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Tabanca "
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/textMesa"
+                    android:fontFamily="@font/inter_medium"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Mesa 001"
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:layout_marginBottom="6dp"
+                    android:id="@+id/textTotalEleitores"
+                    android:fontFamily="@font/inter_medium"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Total de eleitores: 200" />
+
+                <TextView
+                    android:id="@+id/textVotosValidos"
+                    android:fontFamily="@font/inter_medium"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Votos válidos: 150"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="6dp"
+        android:id="@+id/cardTotais"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="15dp">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:background="@color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Título -->
+            <TextView
+                android:id="@+id/textTituloEstatistica"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Estatística de votação"
+                android:layout_marginBottom="4dp"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:fontFamily="@font/inter_bold" />
+
+            <!-- Primeira linha -->
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/totalLayout1"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1"
+                    style="@style/CustomTextInputStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editVotante"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Votantes"
+                        android:inputType="number"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/totalLayout2"
+
+                    android:layout_weight="1"
+                    style="@style/CustomTextInputStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editValido"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Válido"
+                        android:inputType="number" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/totalLayout5"
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="1"
+                    style="@style/CustomTextInputStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editNulo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Nulo"
+                        android:inputType="number"/>
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <!-- Segunda linha -->
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/totalLayout3"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="4dp"
+                    style="@style/CustomTextInputStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editBranco"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Branco"
+                        android:inputType="number"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/totalLayout4"
+                    android:layout_weight="1"
+                    style="@style/CustomTextInputStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editProtesto"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Protesto"
+                        android:inputType="number" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/totalLayout6"
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="1"
+                    style="@style/CustomTextInputStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editAbstencao"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Abstenção"
+                        android:inputType="number" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <!--terceira linha-->
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="6dp"
+        android:layout_weight="1"
+        android:id="@+id/cardDistribuicao"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:cardCornerRadius="15dp"
+        app:strokeColor="@android:color/darker_gray">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@color/white"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- Título -->
+            <TextView
+                android:id="@+id/titleDistribuicao"
+                android:fontFamily="@font/inter_medium"
+                android:textStyle="bold"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Distribuição dos votos por candidato"
+                android:textSize="12sp" />
+
+            <!-- Cabeçalhos -->
+            <LinearLayout
+                android:paddingVertical="8dp"
+                android:paddingHorizontal="4dp"
+                android:layout_width="match_parent"
+                android:layout_height="35dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Posição -->
+                <TextView
+                    android:id="@+id/position"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="Nº"
+                    android:layout_gravity="center"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/inter_bold" />
+
+                <!-- Partido / Candidato -->
+                <TextView
+                    android:id="@+id/nameavatar"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="7"
+                    android:layout_marginStart="12dp"
+                    android:gravity="start"
+                    android:text="Partido"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/inter_bold" />
+
+                <!-- Votos -->
+                <TextView
+                    android:id="@+id/name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="3"
+                    android:layout_marginStart="12dp"
+                    android:gravity="center"
+                    android:text="Votos"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/inter_bold" />
+            </LinearLayout>
+
+            <!-- Lista dos candidatos -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewDistribuicaoVotos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <Button
+        android:layout_marginBottom="8dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:height="60dp"
+        android:id="@+id/btnSalvarAta"
+        android:fontFamily="@font/inter_medium"
+        android:textStyle="bold"
+        android:backgroundTint="@color/green"
+        android:textColor="@color/sand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Salvar ATA"/>
+
+</LinearLayout>

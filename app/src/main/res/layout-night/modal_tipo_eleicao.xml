@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="end"
+    android:layout_gravity="end"
+    android:fitsSystemWindows="false">
+
+    <!-- Cabeçalho -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/btnFechar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/close"
+            android:tint="@color/red"/>
+
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Tipo de Eleição"
+            android:textColor="@color/sand"
+            android:textSize="18sp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp">
+
+        <!-- Região -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/regiaoLayout"
+            style="@style/CustomTextDropDownStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:hintTextColor="@color/sand"
+            android:textColorHint="@color/sand"
+            android:layout_marginBottom="8dp">
+
+            <AutoCompleteTextView
+                android:id="@+id/autoCompleteRegiao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/sand"
+                android:hint="Região"
+                android:textColor="@color/green"
+                android:inputType="none"
+                tools:ignore="SpeakableTextPresentCheck" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Circulo -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/escolaLayout"
+            style="@style/CustomTextDropDownStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:hintTextColor="@color/sand"
+            android:textColorHint="@color/sand"
+            android:layout_marginBottom="8dp">
+
+            <AutoCompleteTextView
+                android:id="@+id/autoCompleteCirculo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/sand"
+                android:hint="Circulo"
+                android:inputType="none"
+                android:textColor="@color/green"
+                tools:ignore="SpeakableTextPresentCheck" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Setor -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/setorLayout"
+            style="@style/CustomTextDropDownStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:hintTextColor="@color/sand"
+            android:textColorHint="@color/sand"
+            android:layout_marginBottom="8dp">
+
+            <AutoCompleteTextView
+                android:id="@+id/autoCompleteSetor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/sand"
+                android:hint="Setor"
+                android:inputType="none"
+                android:textColor="@color/green"
+                tools:ignore="SpeakableTextPresentCheck" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/distritoLayout"
+            style="@style/CustomTextDropDownStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:hintTextColor="@color/sand"
+            android:textColorHint="@color/sand"
+            android:layout_marginBottom="8dp">
+
+            <AutoCompleteTextView
+                android:id="@+id/autoCompleteDistrito"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/sand"
+                android:hint="Distrito"
+                android:inputType="none"
+                android:textColor="@color/green"
+                tools:ignore="SpeakableTextPresentCheck" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tabancaLayout"
+            style="@style/CustomTextDropDownStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:hintTextColor="@color/sand"
+            android:textColorHint="@color/sand"
+            android:layout_marginBottom="8dp">
+
+            <AutoCompleteTextView
+                android:id="@+id/autoCompleteTabanca"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/sand"
+                android:hint="Local de Votação"
+                android:textColor="@color/green"
+                android:inputType="none"
+                tools:ignore="SpeakableTextPresentCheck" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/mesaLayout"
+            style="@style/CustomTextDropDownStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:hintTextColor="@color/sand"
+            android:textColorHint="@color/sand"
+            android:layout_marginBottom="8dp">
+
+            <AutoCompleteTextView
+                android:id="@+id/autoCompleteMesa"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/sand"
+                android:hint="Mesa"
+                android:inputType="none"
+                android:textColor="@color/sand"
+                tools:ignore="SpeakableTextPresentCheck" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+    </LinearLayout>
+    <!-- Botão Salvar -->
+    <LinearLayout
+        android:id="@+id/containerBotoes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <!-- Botão Cancelar -->
+        <Button
+            android:id="@+id/cancelar"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:textColor="@color/green"
+            android:backgroundTint="@color/sand"
+            android:text="Cancelar"
+            android:layout_marginEnd="8dp"/>
+
+        <!-- Botão Salvar -->
+        <Button
+            android:id="@+id/btnEscrever"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="@color/green"
+            android:text="Escrever Ata"
+            android:textColor="@color/sand"/>
+    </LinearLayout>
+
+</LinearLayout>
